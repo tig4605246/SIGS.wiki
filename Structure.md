@@ -1,4 +1,4 @@
-<a href="{{ site.url }}/image/SGS_Structure.png"><img src="{{ site.url }}/image/SGS_Structure.png" alt="Oops, the picture is missing"></a>
+<a href="https://github.com/tig4605246/SIGS/image/SGS_Structure.png"><img src="https://github.com/tig4605246/SIGS/image/SGS_Structure.png" alt="Oops, the picture is missing"></a>
 
 
 ## Current Structure
