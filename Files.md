@@ -26,3 +26,6 @@
 * __conf__
 
   * The configurations of SGS are here
+
+* __image__
+  * Images about the SIGS
